@@ -1,0 +1,25 @@
+{
+    "name": "gabbro-php/identity",
+    "version": "1.006500",
+    "license": "MIT",
+    "description": "Authentication/Authorisation package that contains an identity library",
+    "type": "library",
+
+    "authors": [
+        {
+            "name": "Daniel Bergløv",
+            "email": "d.bergloev@cloudhome.dk"
+        }
+    ],
+
+    "require": {
+        "php": ">=8.0"
+    },
+
+    "autoload": {
+        "psr-4": {
+            "gabbro\\": "src/"
+        },
+        "files": ["bootstrap.php"]
+    }
+}
